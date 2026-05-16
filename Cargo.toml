@@ -1,0 +1,15 @@
+[package]
+name = "sse-frame"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Streaming parser for Server-Sent Events frames as used by LLM APIs (OpenAI, Anthropic, Vertex). Push bytes, get back complete event records. Zero deps."
+authors = ["Mukunda Rao Katta <mukunda.vjcs6@gmail.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/MukundaKatta/sse-frame"
+homepage = "https://github.com/MukundaKatta/sse-frame"
+documentation = "https://docs.rs/sse-frame"
+readme = "README.md"
+keywords = ["sse", "stream", "llm", "parser", "events"]
+categories = ["parsing", "network-programming"]
+exclude = [".github/*", "target/*"]
